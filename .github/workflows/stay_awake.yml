@@ -12,5 +12,5 @@ jobs:
       - name: Node-Persistence-Check
         run: |
           # Use your exact Hugging Face Space URL here
-          curl -I https://huggingface.co/spaces/a334f/Market-Sentiment-Analyzer
+          curl -I https://a334f-market-sentiment-analyzer.hf.space/
           
