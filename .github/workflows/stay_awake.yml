@@ -1,0 +1,11 @@
+name: Node Health Check
+on:
+  schedule:
+    - cron: '0 */4 * * *'
+  workflow_dispatch:
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Heartbeat
+        run: curl -I https://huggingface.co/spaces/a334f/Market_Sentiment_Analyzer
