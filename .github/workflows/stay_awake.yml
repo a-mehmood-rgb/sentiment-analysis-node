@@ -2,14 +2,15 @@ name: Node Health Check
 
 on:
   schedule:
-    - cron: '0 */4 * * *' # Automatically runs every 4 hours
-  workflow_dispatch:      # Allows you to click "Run workflow" manually
+    - cron: '0 * * * *'  # Triggered every hour on the hour
+  workflow_dispatch:      # Manual trigger button for testing
 
 jobs:
   ping:
     runs-on: ubuntu-latest
     steps:
-      - name: Verify-Node-Sync
+      - name: Node-Persistence-Check
         run: |
-          # Note: Spaces with underscores in the name usually use hyphens in the URL
+          # Use your exact Hugging Face Space URL here
           curl -I https://huggingface.co/spaces/a334f/Market-Sentiment-Analyzer
+          
